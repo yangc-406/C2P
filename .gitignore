@@ -1,0 +1,58 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local settings and credentials
+.env
+.env.*
+!/.env.example
+*.pem
+*.key
+
+# Model files, benchmark inputs, and generated output
+/models/
+/data/
+/result/
+/results/
+/runs/
+/outputs/
+/checkpoints/
+*.safetensors
+*.safetensors.index.json
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.gguf
+
+# Local research material and archives
+/server_archive/
+/figures/
+/tmp/
+/after_fact/
+/boundary338/
+/delay_loss/
+/error_timing/
+/fact_benefit/
+/fact_timing/
+/mechanism_check/
+/position_response/
+/position_study/
+/AAAI最终意见.txt
+/45023_Beyond_Uncertainty_Conte*.pdf
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.gz
+*.log
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
